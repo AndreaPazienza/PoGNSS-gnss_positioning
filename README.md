@@ -1,6 +1,6 @@
 # GNSS Orbits and Positioning
 
-This repository contains a project developed for the Principles of GNSS course at Delft University of Technology, attended as part of the ATHENS programme. The project covers satellite orbits, the design of a Galileo-like constellation, and GNSS positioning with RTKLib, implemented in a Jupyter Notebook.
+This repository contains a project developed for the Principles of GNSS course at Delft University of Technology. The project covers satellite orbits, the design of a Galileo-like constellation, and GNSS positioning with RTKLib, implemented in a Jupyter Notebook.
 
 ---
 
